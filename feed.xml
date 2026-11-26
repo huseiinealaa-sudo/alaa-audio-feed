@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ملخصاتي الصوتية</title>
+    <link>https://huseiinealaa-sudo.github.io/alaa-audio-feed/</link>
+    <atom:link href="https://huseiinealaa-sudo.github.io/alaa-audio-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>ar</language>
+    <description>ملخصات صوتية عربية لكتب مختارة، بالأسلوب المعرفي والقصصي والدراسي. بودكاست خاص للاستماع الشخصي.</description>
+    <lastBuildDate>Tue, 24 Nov 2026 15:57:07 GMT</lastBuildDate>
+    <pubDate>Tue, 24 Nov 2026 15:57:07 GMT</pubDate>
+    <itunes:author>Alaa</itunes:author>
+    <itunes:image href="https://huseiinealaa-sudo.github.io/alaa-audio-feed/cover.jpg"/>
+    <image><url>https://huseiinealaa-sudo.github.io/alaa-audio-feed/cover.jpg</url><title>ملخصاتي الصوتية</title><link>https://huseiinealaa-sudo.github.io/alaa-audio-feed/</link></image>
+    <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>الخيميائي — قصصي، 10 دقائق</title>
+      <description><![CDATA[<p>يهبط الليل على كنيسة مهجورة في ريف الأندلس.</p><p>سقفها منهار، وفي مكانٍ كان ملحقًا بالمذبح نبتت شجرة جُمَّيز ضخمة.</p>]]></description>
+      <content:encoded><![CDATA[<p>يهبط الليل على كنيسة مهجورة في ريف الأندلس.</p><p>سقفها منهار، وفي مكانٍ كان ملحقًا بالمذبح نبتت شجرة جُمَّيز ضخمة.</p>]]></content:encoded>
+      <enclosure url="https://huseiinealaa-sudo.github.io/alaa-audio-feed/episodes/2026-11-24-alkhymyayy-story-10min-4065c0.mp3" length="4840221" type="audio/mpeg"/>
+      <guid isPermaLink="false">f6f45d46-9b47-5df0-b900-8970f7445303</guid>
+      <pubDate>Tue, 24 Nov 2026 15:57:07 GMT</pubDate>
+      <itunes:duration>605</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>الخيميائي — معرفي، 10 دقائق</title>
+      <description><![CDATA[<p>رواية للكاتب البرازيلي باولو كويلو، كتبها في نحو أسبوعين، ويحتفل في مقدمة هذه الطبعة بمرور 20 عامًا على نشرها.</p><p>فكرتها أن لكل إنسان «أسطورة شخصية» هي حلمه الخاص، وأن الطريق إلى هذا الحلم يعلّمه كل ما يحتاج إليه؛ «فالطريق لا تقل أهمية عن المكان الذي نصل إليه».</p>]]></description>
+      <content:encoded><![CDATA[<p>رواية للكاتب البرازيلي باولو كويلو، كتبها في نحو أسبوعين، ويحتفل في مقدمة هذه الطبعة بمرور 20 عامًا على نشرها.</p><p>فكرتها أن لكل إنسان «أسطورة شخصية» هي حلمه الخاص، وأن الطريق إلى هذا الحلم يعلّمه كل ما يحتاج إليه؛ «فالطريق لا تقل أهمية عن المكان الذي نصل إليه».</p>]]></content:encoded>
+      <enclosure url="https://huseiinealaa-sudo.github.io/alaa-audio-feed/episodes/2026-11-24-alkhymyayy-knowledge-10min-7a6c50.mp3" length="4396560" type="audio/mpeg"/>
+      <guid isPermaLink="false">fb024f7a-6543-5aaa-80af-46498dd254c1</guid>
+      <pubDate>Tue, 24 Nov 2026 14:38:17 GMT</pubDate>
+      <itunes:duration>550</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>النوم في زمن المناوبات — معرفي، 5 دقائق</title>
+      <description><![CDATA[<p>كتيّب عملي موجَّه إلى من يعملون ليلًا وينامون نهارًا.</p><p>فكرته أن الساعة البيولوجية (Circadian Rhythm) ليست قدرًا ثابتًا، وأنه يمكن إعادة ضبطها بثلاث أدوات: الضوء، والتوقيت، والعادات.</p>]]></description>
+      <content:encoded><![CDATA[<p>كتيّب عملي موجَّه إلى من يعملون ليلًا وينامون نهارًا.</p><p>فكرته أن الساعة البيولوجية (Circadian Rhythm) ليست قدرًا ثابتًا، وأنه يمكن إعادة ضبطها بثلاث أدوات: الضوء، والتوقيت، والعادات.</p>]]></content:encoded>
+      <enclosure url="https://huseiinealaa-sudo.github.io/alaa-audio-feed/episodes/2026-11-10-alnwm-fy-zmn-almnawbat-knowledge-5min-1babf2.mp3" length="2453159" type="audio/mpeg"/>
+      <guid isPermaLink="false">353a1793-53f1-551c-a68d-de321c83b2b5</guid>
+      <pubDate>Tue, 10 Nov 2026 14:05:05 GMT</pubDate>
+      <itunes:duration>307</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
