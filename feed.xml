@@ -9,8 +9,8 @@
     <atom:link href="https://huseiinealaa-sudo.github.io/alaa-audio-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ar</language>
     <description>ملخصات صوتية عربية لكتب مختارة، بالأسلوب المعرفي والقصصي والدراسي. بودكاست خاص للاستماع الشخصي.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 07:23:00 GMT</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 07:23:00 GMT</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 07:30:00 GMT</pubDate>
     <itunes:author>Alaa</itunes:author>
     <itunes:image href="https://huseiinealaa-sudo.github.io/alaa-audio-feed/cover.jpg"/>
     <image><url>https://huseiinealaa-sudo.github.io/alaa-audio-feed/cover.jpg</url><title>ملخصاتي الصوتية</title><link>https://huseiinealaa-sudo.github.io/alaa-audio-feed/</link></image>
@@ -19,13 +19,13 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>تجربة النطق (د): لفظ الجلالة بأربع صيغ جديدة</title>
-      <description><![CDATA[<p>جملتان في كل صيغة: «عبدُ الله» (لام مشددة مفخّمة) و«الحمدُ لله» (لام مشددة مرقّقة).</p><p>الأولى «اللَّاه» وهي المعتمدة الآن في القاموس، والثانية وصل صوتي كامل «عَبْدُلَّاه» و«الحَمْدُلِلَّاه»، والثالثة تشكيل تام مع الإعراب «اللَّهِ»، والرابعة الرسم القرآني التام «ٱللَّٰهِ».</p><p>أخبرني برقم الصيغة الأقرب إلى النطق الصحيح.</p>]]></description>
-      <content:encoded><![CDATA[<p>جملتان في كل صيغة: «عبدُ الله» (لام مشددة مفخّمة) و«الحمدُ لله» (لام مشددة مرقّقة).</p><p>الأولى «اللَّاه» وهي المعتمدة الآن في القاموس، والثانية وصل صوتي كامل «عَبْدُلَّاه» و«الحَمْدُلِلَّاه»، والثالثة تشكيل تام مع الإعراب «اللَّهِ»، والرابعة الرسم القرآني التام «ٱللَّٰهِ».</p><p>أخبرني برقم الصيغة الأقرب إلى النطق الصحيح.</p>]]></content:encoded>
-      <enclosure url="https://huseiinealaa-sudo.github.io/alaa-audio-feed/episodes/2026-12-14-pronunciation-test-d-allah.mp3" length="216237" type="audio/mpeg"/>
-      <guid isPermaLink="false">50689bec-8b54-5999-a5e9-9a62b118124a</guid>
-      <pubDate>Mon, 14 Dec 2026 07:23:00 GMT</pubDate>
-      <itunes:duration>27</itunes:duration>
+      <title>تجربة النطق (د): تفخيم لفظ الجلالة وترقيقه بثلاثة أصوات</title>
+      <description><![CDATA[<p>أربع جمل في كل نسخة: «عبدُ الله» و«اللهُ أكبر» (يُفخَّم)، و«بِسمِ الله» و«الحمدُ لِله» (يُرقَّق)، بكتابة «اللَّاه» المعتمدة في القاموس.</p><p>النسخة الأولى بالصوت الحالي «حامد» (Hamed)، والثانية بصوت «تَيْم» الأردني (Taim)، والثالثة بصوت «باسِل» العراقي (Bassel).</p><p>القياس: الصوت الحالي يرقّق في كل المواضع، و«تَيْم» و«باسِل» يفخّمان ويرقّقان بحسب الموضع. أخبرني أيّ الأصوات تفضّل.</p>]]></description>
+      <content:encoded><![CDATA[<p>أربع جمل في كل نسخة: «عبدُ الله» و«اللهُ أكبر» (يُفخَّم)، و«بِسمِ الله» و«الحمدُ لِله» (يُرقَّق)، بكتابة «اللَّاه» المعتمدة في القاموس.</p><p>النسخة الأولى بالصوت الحالي «حامد» (Hamed)، والثانية بصوت «تَيْم» الأردني (Taim)، والثالثة بصوت «باسِل» العراقي (Bassel).</p><p>القياس: الصوت الحالي يرقّق في كل المواضع، و«تَيْم» و«باسِل» يفخّمان ويرقّقان بحسب الموضع. أخبرني أيّ الأصوات تفضّل.</p>]]></content:encoded>
+      <enclosure url="https://huseiinealaa-sudo.github.io/alaa-audio-feed/episodes/2026-12-14-pronunciation-test-d-allah-voices.mp3" length="275181" type="audio/mpeg"/>
+      <guid isPermaLink="false">32fc59e3-868e-5920-9162-a144fbf41c49</guid>
+      <pubDate>Mon, 14 Dec 2026 07:30:00 GMT</pubDate>
+      <itunes:duration>34</itunes:duration>
       <itunes:episodeType>bonus</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
