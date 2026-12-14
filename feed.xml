@@ -9,8 +9,8 @@
     <atom:link href="https://huseiinealaa-sudo.github.io/alaa-audio-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ar</language>
     <description>ملخصات صوتية عربية لكتب مختارة، بالأسلوب المعرفي والقصصي والدراسي. بودكاست خاص للاستماع الشخصي.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 07:10:00 GMT</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 07:10:00 GMT</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:18:00 GMT</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 07:18:00 GMT</pubDate>
     <itunes:author>Alaa</itunes:author>
     <itunes:image href="https://huseiinealaa-sudo.github.io/alaa-audio-feed/cover.jpg"/>
     <image><url>https://huseiinealaa-sudo.github.io/alaa-audio-feed/cover.jpg</url><title>ملخصاتي الصوتية</title><link>https://huseiinealaa-sudo.github.io/alaa-audio-feed/</link></image>
@@ -18,6 +18,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>تجربة النطق (ج): لفظ الجلالة وكلمة «الفتى»</title>
+      <description><![CDATA[<p>ثلاث صيغ لتصحيح لفظ الجلالة وكلمة «الفَتَى» بعد خطئهما في المقطع (أ). الأولى تشكيل عادي «اللَّه»، والثانية الرسم القرآني «اللّٰه» بالألف الخنجرية، والثالثة كتابة صوتية «اللَّاه» و«الفَتا».</p><p>استمع في كل صيغة إلى: «لغةُ اللَّه» و«عبدُ اللَّه» (لام مشددة مفخّمة)، و«الحمدُ لِلَّه» و«أقسمُ باللَّه» (لام مشددة مرقّقة)، و«ويخرج الفَتَى».</p><p>أخبرني أيّ الصيغ الثلاث صحيحة. المعتمدة الآن في قاموس النطق هي الأولى.</p>]]></description>
+      <content:encoded><![CDATA[<p>ثلاث صيغ لتصحيح لفظ الجلالة وكلمة «الفَتَى» بعد خطئهما في المقطع (أ). الأولى تشكيل عادي «اللَّه»، والثانية الرسم القرآني «اللّٰه» بالألف الخنجرية، والثالثة كتابة صوتية «اللَّاه» و«الفَتا».</p><p>استمع في كل صيغة إلى: «لغةُ اللَّه» و«عبدُ اللَّه» (لام مشددة مفخّمة)، و«الحمدُ لِلَّه» و«أقسمُ باللَّه» (لام مشددة مرقّقة)، و«ويخرج الفَتَى».</p><p>أخبرني أيّ الصيغ الثلاث صحيحة. المعتمدة الآن في قاموس النطق هي الأولى.</p>]]></content:encoded>
+      <enclosure url="https://huseiinealaa-sudo.github.io/alaa-audio-feed/episodes/2026-12-14-pronunciation-test-c-allah-alfata.mp3" length="331053" type="audio/mpeg"/>
+      <guid isPermaLink="false">f361891c-0a85-5519-a9c3-4c2efca2db0b</guid>
+      <pubDate>Mon, 14 Dec 2026 07:18:00 GMT</pubDate>
+      <itunes:duration>41</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>تجربة النطق (أ): الطريقة الحالية</title>
       <description><![CDATA[<p>مقطع مقارنة قصير من ملخص «الخيميائي» بالطريقة الحالية: تشكيل الكاتب للأعلام والكلمات الملتبسة، مع قاموس النطق، وبقية الكلمات بلا تشكيل.</p><p>استمع إلى أربع كلمات: «يرى العالَم» بفتح اللام، و«والحُلم بسيط» بضم الحاء، و«طفلٌ يلعب» بالرفع، و«ألّا يُصدِّق الأحلام».</p><p>قارنه بالحلقة (ب)، ثم أخبرني أيّهما أوضح.</p>]]></description>
